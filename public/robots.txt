@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://united2026.net
+
+# Sitemaps
+Sitemap: https://united2026.net/sitemap.xml

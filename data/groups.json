@@ -1,0 +1,110 @@
+[
+  {
+    "id": "A",
+    "teams": [
+      { "name": "Mexico", "code": "MEX", "flag": "mx", "confederation": "CONCACAF" },
+      { "name": "Germany", "code": "GER", "flag": "de", "confederation": "UEFA" },
+      { "name": "Morocco", "code": "MAR", "flag": "ma", "confederation": "CAF" },
+      { "name": "South Korea", "code": "KOR", "flag": "kr", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "B",
+    "teams": [
+      { "name": "USA", "code": "USA", "flag": "us", "confederation": "CONCACAF" },
+      { "name": "Spain", "code": "ESP", "flag": "es", "confederation": "UEFA" },
+      { "name": "Argentina", "code": "ARG", "flag": "ar", "confederation": "CONMEBOL" },
+      { "name": "Japan", "code": "JPN", "flag": "jp", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "C",
+    "teams": [
+      { "name": "Canada", "code": "CAN", "flag": "ca", "confederation": "CONCACAF" },
+      { "name": "France", "code": "FRA", "flag": "fr", "confederation": "UEFA" },
+      { "name": "Senegal", "code": "SEN", "flag": "sn", "confederation": "CAF" },
+      { "name": "Saudi Arabia", "code": "KSA", "flag": "sa", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "D",
+    "teams": [
+      { "name": "England", "code": "ENG", "flag": "gb-eng", "confederation": "UEFA" },
+      { "name": "Brazil", "code": "BRA", "flag": "br", "confederation": "CONMEBOL" },
+      { "name": "Nigeria", "code": "NGA", "flag": "ng", "confederation": "CAF" },
+      { "name": "Qatar", "code": "QAT", "flag": "qa", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "E",
+    "teams": [
+      { "name": "Portugal", "code": "POR", "flag": "pt", "confederation": "UEFA" },
+      { "name": "Colombia", "code": "COL", "flag": "co", "confederation": "CONMEBOL" },
+      { "name": "Egypt", "code": "EGY", "flag": "eg", "confederation": "CAF" },
+      { "name": "Iran", "code": "IRN", "flag": "ir", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "F",
+    "teams": [
+      { "name": "Netherlands", "code": "NED", "flag": "nl", "confederation": "UEFA" },
+      { "name": "Uruguay", "code": "URU", "flag": "uy", "confederation": "CONMEBOL" },
+      { "name": "Ivory Coast", "code": "CIV", "flag": "ci", "confederation": "CAF" },
+      { "name": "Australia", "code": "AUS", "flag": "au", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "G",
+    "teams": [
+      { "name": "Belgium", "code": "BEL", "flag": "be", "confederation": "UEFA" },
+      { "name": "Ecuador", "code": "ECU", "flag": "ec", "confederation": "CONMEBOL" },
+      { "name": "Cameroon", "code": "CMR", "flag": "cm", "confederation": "CAF" },
+      { "name": "Jordan", "code": "JOR", "flag": "jo", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "H",
+    "teams": [
+      { "name": "Italy", "code": "ITA", "flag": "it", "confederation": "UEFA" },
+      { "name": "Chile", "code": "CHI", "flag": "cl", "confederation": "CONMEBOL" },
+      { "name": "Algeria", "code": "ALG", "flag": "dz", "confederation": "CAF" },
+      { "name": "New Zealand", "code": "NZL", "flag": "nz", "confederation": "OFC" }
+    ]
+  },
+  {
+    "id": "I",
+    "teams": [
+      { "name": "Croatia", "code": "CRO", "flag": "hr", "confederation": "UEFA" },
+      { "name": "Poland", "code": "POL", "flag": "pl", "confederation": "UEFA" },
+      { "name": "Tunisia", "code": "TUN", "flag": "tn", "confederation": "CAF" },
+      { "name": "Iraq", "code": "IRQ", "flag": "iq", "confederation": "AFC" }
+    ]
+  },
+  {
+    "id": "J",
+    "teams": [
+      { "name": "Switzerland", "code": "SUI", "flag": "ch", "confederation": "UEFA" },
+      { "name": "Serbia", "code": "SRB", "flag": "rs", "confederation": "UEFA" },
+      { "name": "Honduras", "code": "HON", "flag": "hn", "confederation": "CONCACAF" },
+      { "name": "Ghana", "code": "GHA", "flag": "gh", "confederation": "CAF" }
+    ]
+  },
+  {
+    "id": "K",
+    "teams": [
+      { "name": "Austria", "code": "AUT", "flag": "at", "confederation": "UEFA" },
+      { "name": "Hungary", "code": "HUN", "flag": "hu", "confederation": "UEFA" },
+      { "name": "Jamaica", "code": "JAM", "flag": "jm", "confederation": "CONCACAF" },
+      { "name": "Ukraine", "code": "UKR", "flag": "ua", "confederation": "UEFA" }
+    ]
+  },
+  {
+    "id": "L",
+    "teams": [
+      { "name": "Romania", "code": "ROU", "flag": "ro", "confederation": "UEFA" },
+      { "name": "Turkey", "code": "TUR", "flag": "tr", "confederation": "UEFA" },
+      { "name": "Costa Rica", "code": "CRC", "flag": "cr", "confederation": "CONCACAF" },
+      { "name": "Peru", "code": "PER", "flag": "pe", "confederation": "CONMEBOL" }
+    ]
+  }
+]
